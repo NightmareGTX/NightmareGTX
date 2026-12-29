@@ -27,14 +27,17 @@
 ## Connect & discover
 
 <p align="center">
-  <a href="https://youtube.com/@nightmare_shadow7">
-    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  <a href="https://youtube.com/@nightmaregtx?si=mRm3LdWV-E-MegBv">
+    <img src="https://img.shields.io/badge/YouTube-%40nightmaregtx-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube @nightmaregtx">
   </a>
-  <a href="https://www.instagram.com/nightmare._.shadow10/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  <a href="https://www.instagram.com/nightmaregtx?dmpr=MXBkeGQ2aTBscmt3dA==">
+    <img src="https://img.shields.io/badge/Instagram-%40nightmaregtx-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @nightmaregtx">
+  </a>
+  <a href="https://github.com/NightmareGTX">
+    <img src="https://img.shields.io/badge/GitHub-NightmareGTX-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub NightmareGTX">
   </a>
   <a href="https://discord.com/">
-    <img src="https://img.shields.io/badge/Discord-nightmare071206-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
+    <img src="https://img.shields.io/badge/Discord-Nightmaregtx123-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Nightmaregtx123">
   </a>
   <a href="https://www.chess.com/">
     <img src="https://img.shields.io/badge/Chess.com-Play-81B64C?style=for-the-badge&logo=chessdotcom&logoColor=white" alt="Chess.com">
@@ -44,9 +47,10 @@
   </a>
 </p>
 
-- **Discord:** `nightmare071206`
-- **YouTube:** [@nightmare_shadow7](https://youtube.com/@nightmare_shadow7)
-- **Instagram:** [@nightmare._.shadow10](https://www.instagram.com/nightmare._.shadow10/)
+- **Discord:** `Nightmaregtx123`
+- **YouTube:** [@nightmaregtx](https://youtube.com/@nightmaregtx?si=mRm3LdWV-E-MegBv)
+- **Instagram:** [@nightmaregtx](https://www.instagram.com/nightmaregtx?dmpr=MXBkeGQ2aTBscmt3dA==)
+- **GitHub:** [NightmareGTX](https://github.com/NightmareGTX)
 
 ## Official links
 
