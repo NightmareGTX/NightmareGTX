@@ -37,7 +37,7 @@
   </a>
   &nbsp;&nbsp;
   <a href="https://sketchware.pro/">
-    <img src="https://img.shields.io/badge/Sketchware-Pro-4A90E2?style=for-the-badge" height="36" alt="Sketchware Pro">
+    <img src="https://raw.githubusercontent.com/Sketchware-Pro/Sketchware-Pro/main/assets/Sketchware-Pro.png" width="64" height="64" alt="Sketchware Pro">
   </a>
 </p>
 
