@@ -17,6 +17,34 @@
 - **[NightDev](https://github.com/NightmareGTX/DevSpace)** — developer workspace and official website.
 - **[Neon_APK](https://github.com/NightmareGTX/Neon_APK)** — Android app project.
 
+## Tools & platforms
+
+<p align="center">
+  <a href="https://www.unrealengine.com/">
+    <img src="https://cdn.simpleicons.org/unrealengine/000000" width="64" height="64" alt="Unreal Engine">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://godotengine.org/">
+    <img src="https://cdn.simpleicons.org/godotengine/478CBF" width="64" height="64" alt="Godot">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://nightmaregtx.github.io/DevSpace/">
+    <img src="https://raw.githubusercontent.com/NightmareGTX/DevSpace/main/assets/nightdev-logo.svg" width="64" height="64" alt="NightDev website">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://unity.com/">
+    <img src="https://cdn.simpleicons.org/unity/000000" width="64" height="64" alt="Unity">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://sketchware.pro/">
+    <img src="https://img.shields.io/badge/Sketchware-Pro-4A90E2?style=for-the-badge" height="36" alt="Sketchware Pro">
+  </a>
+</p>
+
+<p align="center">
+  <sub>Unreal Engine · Godot · NightDev · Unity · Sketchware Pro</sub>
+</p>
+
 ## Explore
 
 - Software and web development
